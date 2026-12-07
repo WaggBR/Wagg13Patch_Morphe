@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/WaggBR/Wagg13Patch_Morphe/compare/v1.0.0...v1.0.1) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* track patches-bundle.json and remove dev backmerge ([6ee6079](https://github.com/WaggBR/Wagg13Patch_Morphe/commit/6ee60792fbd1f8ee21b82866ced419fedfab5713))
+
 ## 1.0.0 (2026-12-07)
 
 ### ✨ New Features
