@@ -3,34 +3,6 @@
   "version": "1.0.0",
   "patches": [
     {
-      "name": "Account switcher",
-      "description": "Enables the app's built-in account switcher, so you can keep several accounts (up to 3) and switch between them without signing out.",
-      "default": true,
-      "dependencies": [],
-      "compatiblePackages": [
-        {
-          "packageName": "com.anthropic.claude",
-          "name": "Claude",
-          "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#D97757",
-          "signatures": null,
-          "targets": [
-            {
-              "version": "1.261112.18",
-              "versionCodes": {
-                "ARM64_V8A": 26111218
-              },
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
       "name": "Block app open reports",
       "description": "Stops the app from telling BuzzCast every time you open it.",
       "default": false,
@@ -59,37 +31,6 @@
       "options": []
     },
     {
-      "name": "Bypass PairIP (Sleep Monitor)",
-      "description": "Desativa as verificações de integridade e licença do PairIP, que derrubam o app quando ele é re-assinado.",
-      "default": true,
-      "dependencies": [],
-      "compatiblePackages": [
-        {
-          "packageName": "com.sleepmonitor.aio",
-          "name": "Sleep Monitor - Sono Rastreador",
-          "description": null,
-          "apkFileType": "APKS",
-          "appIconColor": "#3F51B5",
-          "signatures": null,
-          "targets": [
-            {
-              "version": "v3.2.0.1",
-              "versionCodes": {
-                "ARM64_V8A": 643,
-                "ARMEABI_V7A": 643,
-                "X86_64": 643,
-                "X86": 643
-              },
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
       "name": "Bypass signature check",
       "description": "Prevents the app from closing automatically after being patched.",
       "default": true,
@@ -105,34 +46,6 @@
           "targets": [
             {
               "version": "30.9.5",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Change games folder",
-      "description": "Saves downloaded games to the Download/IGAMESPS2/ISO folder.",
-      "default": true,
-      "dependencies": [
-        "ResourcePatch"
-      ],
-      "compatiblePackages": [
-        {
-          "packageName": "app.igames.ps2",
-          "name": "IGAMES+PS2",
-          "description": null,
-          "apkFileType": "XAPK",
-          "appIconColor": null,
-          "signatures": null,
-          "targets": [
-            {
-              "version": "2.2.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -187,32 +100,6 @@
             },
             {
               "version": "14.45.0",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Disable PairIP license check",
-      "description": "Stops the Play Store license check from closing the app after re-signing.",
-      "default": true,
-      "dependencies": [],
-      "compatiblePackages": [
-        {
-          "packageName": "app.igames.ps2",
-          "name": "IGAMES+PS2",
-          "description": null,
-          "apkFileType": "XAPK",
-          "appIconColor": null,
-          "signatures": null,
-          "targets": [
-            {
-              "version": "2.2.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -327,65 +214,6 @@
           "targets": [
             {
               "version": "435.0.0.37.76",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Enable Premium",
-      "description": "Faz o Sleep Monitor tratar a conta atual como VIP (estado local).",
-      "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
-      "compatiblePackages": [
-        {
-          "packageName": "com.sleepmonitor.aio",
-          "name": "Sleep Monitor - Sono Rastreador",
-          "description": null,
-          "apkFileType": "APKS",
-          "appIconColor": "#3F51B5",
-          "signatures": null,
-          "targets": [
-            {
-              "version": "v3.2.0.1",
-              "versionCodes": {
-                "ARM64_V8A": 643,
-                "ARMEABI_V7A": 643,
-                "X86_64": 643,
-                "X86": 643
-              },
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Fix install stuck on Waiting",
-      "description": "Finishes the installation when the game file is already saved, so the game does not stay on \"Waiting\".",
-      "default": true,
-      "dependencies": [],
-      "compatiblePackages": [
-        {
-          "packageName": "app.igames.ps2",
-          "name": "IGAMES+PS2",
-          "description": null,
-          "apkFileType": "XAPK",
-          "appIconColor": null,
-          "signatures": null,
-          "targets": [
-            {
-              "version": "2.2.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -582,32 +410,6 @@
           "targets": [
             {
               "version": "3.3.02",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Hide sources update notice",
-      "description": "Hides the \"updating sources\" and \"sources updated\" messages shown on the home screen.",
-      "default": true,
-      "dependencies": [],
-      "compatiblePackages": [
-        {
-          "packageName": "app.morphe.manager",
-          "name": "Morphe Manager",
-          "description": null,
-          "apkFileType": "APK",
-          "appIconColor": "#00AEEF",
-          "signatures": null,
-          "targets": [
-            {
-              "version": "2.4.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -838,34 +640,6 @@
           "targets": [
             {
               "version": "13.0.2.0",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Remove ads",
-      "description": "Disables ads (banner, interstitial, open, rewarded) and the consent pop-up.",
-      "default": true,
-      "dependencies": [
-        "ResourcePatch"
-      ],
-      "compatiblePackages": [
-        {
-          "packageName": "com.ovz.carscanner",
-          "name": "Car Scanner",
-          "description": null,
-          "apkFileType": null,
-          "appIconColor": null,
-          "signatures": null,
-          "targets": [
-            {
-              "version": "2.1.50",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1479,32 +1253,6 @@
     },
     {
       "name": "Unlock Premium",
-      "description": "Enables Premium features and removes ads (bypasses signature check).",
-      "default": true,
-      "dependencies": [],
-      "compatiblePackages": [
-        {
-          "packageName": "app.igames.ps2",
-          "name": "IGAMES+PS2",
-          "description": null,
-          "apkFileType": "XAPK",
-          "appIconColor": null,
-          "signatures": null,
-          "targets": [
-            {
-              "version": "2.2.0",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Unlock Premium",
       "description": "Unlocks all premium features in Image & Video Date Fixer.",
       "default": true,
       "dependencies": [],
@@ -1604,7 +1352,7 @@
     },
     {
       "name": "Unlock Pro",
-      "description": "Unlocks Car Scanner Pro features.",
+      "description": "Enables Car Scanner Pro on 2.2.52 (arm64) and keeps the app working after patching.",
       "default": true,
       "dependencies": [],
       "compatiblePackages": [
@@ -1617,7 +1365,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "2.1.50",
+              "version": "2.2.52",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
