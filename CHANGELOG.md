@@ -1,3 +1,9 @@
+## [1.1.0-dev.2](https://github.com/WaggBR/Wagg13Patch_Morphe/compare/v1.1.0-dev.1...v1.1.0-dev.2) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **repo:** remove hardcoded bundle version ([30f7a65](https://github.com/WaggBR/Wagg13Patch_Morphe/commit/30f7a65c377a51e2605b75f7fa2a51a6d7771a4b))
+
 ## [1.1.0-dev.1](https://github.com/WaggBR/Wagg13Patch_Morphe/compare/v1.0.1...v1.1.0-dev.1) (2026-12-10)
 
 ### 🐛 Bug Fixes

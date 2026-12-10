@@ -417,7 +417,7 @@ Open this link on your Android device with Morphe Manager installed:
 The list below contains the complete patch-level index, including exact supported versions and short descriptions. Expand an app to inspect its patches.
 
 <!-- PATCHES_START -->
-> **[v1.1.0-dev.1](https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.1.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;163 patches total
+> **[v1.1.0-dev.2](https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.1.0-dev.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;163 patches total
 <a id="app-mediafire"></a>
 <details>
 <summary>📦 MediaFire&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
