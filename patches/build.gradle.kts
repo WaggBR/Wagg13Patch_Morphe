@@ -1,8 +1,9 @@
 group = "app.wagg13"
 
-val bundleVersion = "1.8.0"
-
-version = bundleVersion
+// No hardcoded version here: project.version comes from the `version` property in
+// gradle.properties, which gradle-semantic-release-plugin sets to the next release
+// version before building — so the .mpp filename matches the release tag and the
+// download_url written to patches-bundle.json.
 
 patches {
     about {
@@ -13,7 +14,6 @@ patches {
         contact = "https://github.com/WaggBR/Wagg13Patch_Morphe/issues"
         website = "https://github.com/WaggBR"
         license = "GPLv3"
-        version = bundleVersion
     }
 }
 
