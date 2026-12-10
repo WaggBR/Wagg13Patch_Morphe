@@ -1,14 +1,19 @@
 group = "app.wagg13"
 
+val bundleVersion = "1.8.0"
+
+version = bundleVersion
+
 patches {
     about {
         name = "Wagg13Patch_Morphe"
-        description = "Modding apps i like "
-        source = "git@github.com:WaggBR/Wagg13Patch_Morphe.git"
+        description = "Extra patches for the apps I use, built for Morphe."
+        source = "https://github.com/WaggBR/Wagg13Patch_Morphe"
         author = "Wagg13"
-        contact = "t.me/wagg13"
+        contact = "https://github.com/WaggBR/Wagg13Patch_Morphe/issues"
         website = "https://github.com/WaggBR"
         license = "GPLv3"
+        version = bundleVersion
     }
 }
 
