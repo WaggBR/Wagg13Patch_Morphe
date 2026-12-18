@@ -1,15 +1,12 @@
 /**
  * Original code is credited to Morphe:
- * https://github.com/MorpheApp/morphe-patches/blob/main/extensions/shared-youtube/library/src/main/java/app/morphe/extension/shared/patches/GmsCoreSupportPatch.java
  *
- * Copyright 2026 Hoo-dles
- * https://github.com/hoo-dles/morphe-patches
  */
 
-package hoodles.morphe.extension.microg;
+package app.morphe.extension.microg;
 
 import static app.morphe.extension.shared.StringRef.str;
-import static hoodles.morphe.extension.shared.requests.Route.Method.GET;
+import static app.morphe.extension.shared.requests.Route.Method.GET;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;
@@ -36,9 +33,9 @@ import java.util.Locale;
 
 import app.morphe.extension.shared.Logger;
 import app.morphe.extension.shared.Utils;
-import hoodles.morphe.extension.shared.ui.CustomDialog;
-import hoodles.morphe.extension.shared.requests.Requester;
-import hoodles.morphe.extension.shared.requests.Route;
+import app.morphe.extension.shared.ui.CustomDialog;
+import app.morphe.extension.shared.requests.Requester;
+import app.morphe.extension.shared.requests.Route;
 
 @SuppressWarnings("unused")
 public class MicroGSupport {

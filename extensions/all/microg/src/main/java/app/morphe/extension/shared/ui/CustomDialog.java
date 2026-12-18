@@ -1,4 +1,4 @@
-package hoodles.morphe.extension.shared.ui;
+package app.morphe.extension.shared.ui;
 
 import android.app.Dialog;
 import android.content.Context;

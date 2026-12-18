@@ -1,17 +1,15 @@
 /**
- * Copyright 2026 Hoo-dles
- * https://github.com/hoo-dles/morphe-patches
  */
 
-package hoodles.morphe.patches.all.microg
+package app.morphe.patches.all.microg
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.patch.resourcePatch
 import com.android.tools.smali.dexlib2.analysis.reflection.util.ReflectionUtils.javaToDexName
-import hoodles.morphe.util.getEndEntityCertificate
-import hoodles.morphe.util.isCertMaybeInauthentic
+import app.morphe.patches.util.getEndEntityCertificate
+import app.morphe.patches.util.isCertMaybeInauthentic
 import java.security.MessageDigest
 import javax.xml.xpath.XPathConstants
 import javax.xml.xpath.XPathFactory

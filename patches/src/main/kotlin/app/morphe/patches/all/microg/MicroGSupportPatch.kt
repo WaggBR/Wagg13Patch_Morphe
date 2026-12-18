@@ -1,12 +1,9 @@
 /**
  * Original code is credited to Morphe:
- * https://github.com/MorpheApp/morphe-patches/blob/main/patches/src/main/kotlin/app/morphe/patches/shared/misc/gms/GmsCoreSupportPatch.kt
  *
- * Copyright 2026 Hoo-dles
- * https://github.com/hoo-dles/morphe-patches
  */
 
-package hoodles.morphe.patches.all.microg
+package app.morphe.patches.all.microg
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
@@ -20,10 +17,10 @@ import com.android.tools.smali.dexlib2.iface.instruction.formats.Instruction21c
 import com.android.tools.smali.dexlib2.iface.instruction.formats.Instruction35c
 import com.android.tools.smali.dexlib2.iface.reference.StringReference
 import com.android.tools.smali.dexlib2.immutable.reference.ImmutableStringReference
-import hoodles.morphe.patches.shared.misc.resources.addAppResources
-import hoodles.morphe.patches.shared.misc.resources.addResourcesPatch
+import app.morphe.patches.shared.misc.resources.addAppResources
+import app.morphe.patches.shared.misc.resources.addResourcesPatch
 
-internal const val EXTENSION_CLASS_DESCRIPTOR = "Lhoodles/morphe/extension/microg/MicroGSupport;"
+internal const val EXTENSION_CLASS_DESCRIPTOR = "Lapp/morphe/extension/microg/MicroGSupport;"
 internal const val GMS_CORE_VENDOR_GROUP_ID = "app.revanced"
 
 private val microGExtensionPatch = bytecodePatch(

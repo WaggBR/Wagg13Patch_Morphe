@@ -1,18 +1,15 @@
 /**
  * Original code is credited to Morphe:
- * https://github.com/MorpheApp/morphe-patches-https://github.com/MorpheApp/morphe-patches/blob/main/patches/src/main/kotlin/app/morphe/patches/all/misc/resources/AddResourcesPatch.ktlibrary/blob/main/patch-library/src/main/kotlin/app/morphe/patches/all/misc/resources/ResourceMappingPatch.kt
  *
- * Copyright 2026 Hoo-dles
- * https://github.com/hoo-dles/morphe-patches
  */
 
-package hoodles.morphe.patches.shared.misc.resources
+package app.morphe.patches.shared.misc.resources
 
 import app.morphe.patcher.patch.resourcePatch
 import app.morphe.util.forEachChildElement
 import app.morphe.util.getNode
 import app.morphe.util.inputStreamFromBundledResource
-import hoodles.morphe.util.sanitizeAndroidResourceString
+import app.morphe.patches.util.sanitizeAndroidResourceString
 import java.util.Locale
 import java.util.logging.Level
 import java.util.logging.Logger

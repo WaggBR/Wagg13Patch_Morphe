@@ -1,4 +1,4 @@
-package hoodles.morphe.extension.shared.requests;
+package app.morphe.extension.shared.requests;
 
 import java.net.URL;
 

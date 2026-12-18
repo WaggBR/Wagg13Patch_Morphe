@@ -1,4 +1,4 @@
-package app.template.extension;
+package app.morphe.extension.example;
 
 @SuppressWarnings("unused")
 public class ExamplePatch {
