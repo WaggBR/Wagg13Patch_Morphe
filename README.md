@@ -509,7 +509,7 @@ Open this link on your Android device with Morphe Manager installed:
 The list below contains the complete patch-level index, including exact supported versions and short descriptions. Expand an app to inspect its patches.
 
 <!-- PATCHES_START -->
-> **[v1.8.0](https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.8.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;209 patches total
+> **[v1.2.0-dev.1](https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.2.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;209 patches total
 <a id="app-f-droid"></a>
 <details>
 <summary>📦 F-Droid&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
@@ -533,7 +533,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 5.9.18 |
-| :----: |
+| :---: |
 
 - **AMOLED theme**
   Makes dark mode pure black. Light mode stays the same.
@@ -552,7 +552,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 6.5.13 |
-| :----: |
+| :---: |
 
 - **AMOLED theme**
   Turns the Dark Theme into pure black for OLED screens (backgrounds, toolbar, tabs, status bar and settings) and enables it by default. You can still switch it off in Settings.
@@ -571,7 +571,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.0.10 |
-| :----: |
+| :---: |
 
 - **AMOLED theme Extended**
   Makes the Black theme truly black on every screen (settings, about, editor, dialogs, menus, toolbar and status bar) and the default on a fresh install. A theme you already picked is kept.
@@ -592,7 +592,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.261119.19 | 1.261120.19 | 1.261209.19 | 1.261211.19 |
-| :---------: | :---------: | :---------: | :---------: |
+| :---: | :---: | :---: | :---: |
 
 - **Account switcher**
   Enables the app's built-in account switcher, so you can keep several accounts (up to 3) and switch between them without signing out.
@@ -611,7 +611,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 13.4.6.2 |
-| :------: |
+| :---: |
 
 - **Anti-delete messages**
   Keeps messages that other people delete, while your own deletes still work.
@@ -656,7 +656,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 452.1.0.53.64 | 439.0.0.37.89 |
-| :-----------: | :-----------: |
+| :---: | :---: |
 
 - **Archive current story**
   Adds "Archive current story" to the long-press menu of your own story avatar.
@@ -679,7 +679,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 6.68 |
-| :--: |
+| :---: |
 
 - **Black AMOLED theme**
   Makes the dark theme of every accent color truly black (windows, cards, toolbar, dialogs and Material 3 surfaces). The light theme is not changed.
@@ -699,7 +699,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.3.02 |
-| :----: |
+| :---: |
 
 - **Block app open reports**
   Stops the app from telling BuzzCast every time you open it.
@@ -753,7 +753,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 7.63.0.76330810 |
-| :-------------: |
+| :---: |
 
 - **Block tracking**
   Stops the app from sending your usage data and from tracking you for ads.
@@ -772,7 +772,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 14.39.0 | 14.40.0 | 14.41.0 | 14.44.0 | 14.45.0 | 14.46.0 | 14.47.0 |
-| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 - **Block usage tracking**
   Stops the app from sending your activity to Firebase and AppsFlyer.
@@ -826,7 +826,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.19.0 |
-| :----: |
+| :---: |
 
 - **Custom sun value**
   Sets the starting sun and the amount each sun pickup adds.
@@ -853,7 +853,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.5.2.0029 |
-| :--------: |
+| :---: |
 
 - **Custom video bitrate**
   Records video at exactly the quality/file-size you choose, instead of the Low/Medium/High presets. Small preview copies are unchanged.
@@ -875,7 +875,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 5.494.0 |
-| :-----: |
+| :---: |
 
 - **Disable ad network SDKs**
   Stops several advertising companies from starting when the app opens. May break rewarded videos.
@@ -906,7 +906,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 6.7.000500.0 |
-| :----------: |
+| :---: |
 
 - **Disable analytics**
   Stops the app from sending usage data to Xiaomi.
@@ -925,7 +925,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 4.2.18 |
-| :----: |
+| :---: |
 
 - **Disable telemetry**
   Turns off Firebase Analytics, Google Analytics, advertising ID collection and Crashlytics through the manifest.
@@ -944,7 +944,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 605116 |
-| :----: |
+| :---: |
 
 - **Disable telemetry**
   Turns off analytics (Firebase, Crashlytics, Facebook) and removes unused ad permissions.
@@ -977,10 +977,9 @@ The list below contains the complete patch-level index, including exact supporte
 
 **🎯 Supported versions:**
 
-| 435.0.0.37.76 |                           451.0.0.53.80                           |
-| :-----------: | :---------------------------------------------------------------: |
-|               |           arm64-v8a InstaPrime V8.1 Clone only (SHA-256           |
-|               | 1226331FC74FFDCCC21A5C62F2E65A16F9B3B14A2C4CAEA514E32FF94AD4D97D) |
+| 435.0.0.37.76 | 451.0.0.53.80 |
+| :---: | :---: |
+|  | arm64-v8a InstaPrime V8.1 Clone only (SHA-256 1226331FC74FFDCCC21A5C62F2E65A16F9B3B14A2C4CAEA514E32FF94AD4D97D) |
 
 - **Disable update check**
   Turns off InstaPrime's update check so no update dialog or forced update is ever shown.
@@ -988,8 +987,7 @@ The list below contains the complete patch-level index, including exact supporte
   Enables an unlimited local Premium subscription in the mod's features and removes the forced update.
 - **InstaPrime v8 full mod (beta 2)**
   Full InstaPrime V8.1 mod (base 451.0.0.53.80, arm64): local Premium, ads/analytics/update off
-- **Acknowledgment**
-    credits to Ovila for the telemetry patches
+
 </details>
 
 <a id="app-amnis"></a>
@@ -1000,7 +998,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.0.18 |
-| :----: |
+| :---: |
 
 - **Enable Premium**
   Unlocks Premium and blocks every ad — banners, full-screen and rewarded. Warning: some torrents may still fail to load or close the app.
@@ -1030,7 +1028,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.3.6 Lancelot |
-| :------------: |
+| :---: |
 
 - **Enable Premium**
   Unlocks premium features and skips the purchase screen.
@@ -1049,7 +1047,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 31.2.6 |
-| :----: |
+| :---: |
 
 - **Enable dark mode**
   Turns on Picsart's built-in dark theme, with pure-black backgrounds (best on OLED/AMOLED screens). Experimental: it rewrites a lot of the interface, so some screens can look wrong or misbehave.
@@ -1073,7 +1071,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 4.11.1 |
-| :----: |
+| :---: |
 
 - **Enable premium**
   Unlocks premium features such as date conditions, multiple rules, and backups.
@@ -1105,7 +1103,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 10.47.83.1035954505.3-release |
-| :---------------------------: |
+| :---: |
 
 - **Glass effect**
   Gives the main screen a frosted-glass look: see-through cards and bars over the wallpaper, plus a soft light edge on the bottom bar. Settings and dialogs stay solid. With window blur (Android 12+) the wallpaper is also blurred; without it the surfaces stay translucent over the sharp wallpaper. WARNING: online translation will not work in patched builds. Morphe re-signs the APK and Google's servers reject re-signed apps (HTTP 400, 'check your connection' error, spatula app-credential check against the Google signing certificate). This affects every re-signed build, patched or not; use the original APK for online translation.
@@ -1156,7 +1154,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 12.0.11 |
-| :-----: |
+| :---: |
 
 - **Hide Premium promotions**
   Hides upsell banners and 'go premium' buttons so the app shows only your tools.
@@ -1173,7 +1171,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 2.7.1 | 2.8.0 | 2.10.2 | 2.11.0 |
-| :---: | :---: | :----: | :----: |
+| :---: | :---: | :---: | :---: |
 
 - **Hide alerts while scrolling**
   Tucks the home alerts away while you scroll the app list and shows them again at the top.
@@ -1192,7 +1190,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.3.2.3 |
-| :-----: |
+| :---: |
 
 - **Install alongside original (com.miui.notes.morphe)**
   Installs it as a separate cloned app (package com.miui.notes.morphe) so it can sit alongside the original Xiaomi Notes.
@@ -1214,7 +1212,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 457.0.0.56.73 |
-| :-----------: |
+| :---: |
 
 - **Instants Mod (457)**
   Gallery photo/video upload for Instagram Instants 457, with the camera's filters.
@@ -1248,7 +1246,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | V1-250221 |
-| :-------: |
+| :---: |
 
 - **Permission prompt on start**
   Shows the "All files access" permission dialog when the app starts and opens the app's own settings page.
@@ -1267,7 +1265,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 2.1.50 |
-| :----: |
+| :---: |
 
 - **Photo Search Remove Ads**
   Removes all ads (banners, full-screen and app-open ads) and stops the app from requesting them.
@@ -1283,8 +1281,8 @@ The list below contains the complete patch-level index, including exact supporte
 
 **🎯 Supported versions:**
 
-| 16  |
-| :-: |
+| 16 |
+| :---: |
 
 - **ROM compatibility layer**
   Lets Pixel Launcher run on non-Pixel Android 16 ROMs, -tested in HyperOS
@@ -1299,7 +1297,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.40.1 |
-| :----: |
+| :---: |
 
 - **Remove Ads**
   Removes all ads from the app. Works only on version 3.40.1.
@@ -1318,7 +1316,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 2.381.110 |
-| :-------: |
+| :---: |
 
 - **Remove BG Remove Ads**
   Removes all ads (banners, full-screen, app-open, native and rewarded) and stops the app from requesting them.
@@ -1335,7 +1333,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 2.1.50 | 2.2.52 |
-| :----: | :----: |
+| :---: | :---: |
 
 - **Remove ads**
   Disables ads (banner, interstitial, open, rewarded) and the consent pop-up.
@@ -1352,7 +1350,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.60 |
-| :--: |
+| :---: |
 
 - **Remove ads**
   Stops the ad service from loading the full-screen ads. Requires "Unlock premium".
@@ -1374,7 +1372,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 36.0.0 |
-| :----: |
+| :---: |
 
 - **Remove ads**
   Removes the banner ads and the full-screen ads shown when saving or sharing.
@@ -1389,7 +1387,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 2.12.1 |
-| :----: |
+| :---: |
 
 - **Remove ads**
   Removes the banner ads shown in the app.
@@ -1406,7 +1404,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.8.21 |
-| :----: |
+| :---: |
 
 - **Remove ads**
   Removes all ad types and stops the ad service from starting. Requires "Unlock premium".
@@ -1457,7 +1455,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.73 |
-| :--: |
+| :---: |
 
 - **Remove ads and unlock features**
   Removes all ads and unlocks the features that normally ask you to watch an ad first.
@@ -1472,7 +1470,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.11.1 |
-| :----: |
+| :---: |
 
 - **Remove ads and video blocking**
   Removes banners and rewarded video ads when scheduling or favoriting. Also adds a link to the developer's Telegram channel at the top.
@@ -1531,7 +1529,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.30.80 |
-| :-----: |
+| :---: |
 
 - **StickerMaker Remove Ads**
   Stops the app from requesting and showing any ad (interstitial, app open, native and banner).
@@ -1548,7 +1546,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 17.44.0 | 17.46.1 |
-| :-----: | :-----: |
+| :---: | :---: |
 
 - **Tinder AMOLED Theme**
   Turns the dark theme backgrounds (main surface, cards, sheets, menus and profile screens) pure black.
@@ -1622,7 +1620,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.11.0 | 3.10.1 |
-| :----: | :----: |
+| :---: | :---: |
 
 - **Unlock Premium**
   Unlocks all premium features in Image & Video Date Fixer.
@@ -1637,7 +1635,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.4 | 1.4.1 | 1.4.4 | 1.4.8 |
-| :-: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: |
 
 - **Unlock Premium**
   Unlocks premium camera features and removes license verification.
@@ -1652,7 +1650,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 14.3 |
-| :--: |
+| :---: |
 
 - **Unlock premium**
   Unlocks premium features and removes ads.
@@ -1692,7 +1690,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 6.47.1 |
-| :----: |
+| :---: |
 
 - **Yoosee Remove Ads**
   Removes the opening ad, banners and rewarded videos, and stops the ad service from starting.
@@ -1709,7 +1707,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 7.9.5_G |
-| :-----: |
+| :---: |
 
 - **iCSee Remove Ads**
   Removes the ads shown when the app opens and between screens.
