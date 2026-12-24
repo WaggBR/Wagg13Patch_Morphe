@@ -88,7 +88,7 @@ A quick overview of what each app's patches change. Select an app to jump to its
     <td width="50%" valign="middle">
       <a href="#app-car-scanner"><img src="assets/readme/app-icons/car-scanner.svg" width="56" height="56" align="left" alt="Car Scanner icon" /></a>
       <strong><a href="#app-car-scanner">Car Scanner</a></strong><br />
-      <sub>2 patches · v2.2.52 / v2.2.64</sub><br />
+      <sub>2 patches · v2.1.50 / v2.2.52</sub><br />
       <sub>Pro unlock for the 2.2.52 and 2.2.64 arm64 builds; Pro also hides ads.</sub>
     </td>
     <td width="50%" valign="middle">
@@ -228,7 +228,7 @@ A quick overview of what each app's patches change. Select an app to jump to its
     <td width="50%" valign="middle">
       <a href="#app-video-downloader"><img src="assets/readme/app-icons/video-downloader.svg" width="56" height="56" align="left" alt="Video Downloader icon" /></a>
       <strong><a href="#app-video-downloader">Video Downloader</a></strong><br />
-      <sub>6 patches · v2.7.9</sub><br />
+      <sub>6 patches · v2.8.0</sub><br />
       <sub>Ad removal, Premium unlock, popup blocking, splash skip and signature fix.</sub>
     </td>
     <td width="50%" valign="middle">
@@ -262,7 +262,7 @@ A quick overview of what each app's patches change. Select an app to jump to its
     <td width="50%" valign="middle">
       <a href="#app-blackmagic-camera"><img src="assets/readme/app-icons/blackmagic-camera.svg" width="56" height="56" align="left" alt="Blackmagic Camera icon" /></a>
       <strong><a href="#app-blackmagic-camera">Blackmagic Camera</a></strong><br />
-      <sub>4 patches · v3.5.2.0029</sub><br />
+      <sub>4 patches · v3.6.1.0001</sub><br />
       <sub>Unlocks the debug menu, custom bitrate, privacy hardening and license bypass.</sub>
     </td>
   </tr>
@@ -304,7 +304,7 @@ A quick overview of what each app's patches change. Select an app to jump to its
     <td width="50%" valign="middle">
       <a href="#app-sticker-ly"><img src="assets/readme/app-icons/sticker-ly.svg" width="56" height="56" align="left" alt="Sticker.ly icon" /></a>
       <strong><a href="#app-sticker-ly">Sticker.ly</a></strong><br />
-      <sub>3 patches · v3.40.1</sub><br />
+      <sub>3 patches · v3.43.1</sub><br />
       <sub>Unlocks Plus, removes ads and the sticker watermark.</sub>
     </td>
   </tr>
@@ -381,7 +381,7 @@ A quick overview of what each app's patches change. Select an app to jump to its
     <td width="50%" valign="middle">
       <a href="#app-devcheck"><img src="assets/readme/app-icons/devcheck.svg" width="56" height="56" align="left" alt="DevCheck icon" /></a>
       <strong><a href="#app-devcheck">DevCheck</a></strong><br />
-      <sub>3 patches · v6.68</sub><br />
+      <sub>3 patches · v6.68 / v6.77</sub><br />
       <sub>Pro unlock, true-black AMOLED theme and menu cleanup.</sub>
     </td>
     <td width="50%" valign="middle">
@@ -1871,7 +1871,7 @@ The list below contains the complete patch-level index, including exact supporte
 - **Functionality:**
   - **Unlock Pro (2.2.52):** Pro unlock for the 2.2.52 arm64 build, rewriting its managed store and native guard so the app keeps working after patching.
   - **Unlock Pro (2.2.64):** Pro unlock for the 2.2.64 arm64 build, same managed-store transformation. With Pro active the app hides its ads.
-- **Compatibility:** v2.2.52 and v2.2.64
+- **Compatibility:** v2.1.50 and v2.2.52
 - **Status:** ✅ Active & Maintained
 - **Limitations:** The Pro state is simulated locally. Features or services validated by Car Scanner's servers remain unavailable.
 
@@ -2170,7 +2170,7 @@ The list below contains the complete patch-level index, including exact supporte
   - **Video Downloader Skip splash screen:** opens the app directly to the main screen.
   - **Video Downloader Remove from default browser list:** removes the app from the system browser/default-open chooser for web links.
   - **Video Downloader Disable downloader from download menu:** removes the app from the system "Download file with" chooser.
-- **Compatibility:** v2.7.9 only
+- **Compatibility:** v2.8.0 only
 - **Status:** 🧪 New
 - **Note:** the signature/integrity fix is applied automatically with any patch selection.
 
@@ -2190,7 +2190,7 @@ The list below contains the complete patch-level index, including exact supporte
   - **Unlock Plus:** makes the app treat you as a Plus subscriber.
   - **Remove Ads:** stops all ads from loading, including video ads and ads shown when the app opens.
   - **Remove Sticker Watermark:** removes the watermark added to saved stickers.
-- **Compatibility:** v3.40.1 only, `.apkm` from APKMirror (the patches are tied to this exact version)
+- **Compatibility:** v3.43.1 only, `.apkm` from APKMirror (the patches are tied to this exact version)
 - **Status:** Beta — not yet tested on a device.
 - **Limitations:** Only features decided on the device can be unlocked; anything checked by Sticker.ly's servers cannot be. To log in with Facebook, uninstall the Facebook app first (the patched app fails its login check).
 - **Ban risk:** Account restrictions or bans are possible. The author is not responsible for them.
