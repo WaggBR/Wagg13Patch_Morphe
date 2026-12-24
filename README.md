@@ -23,8 +23,8 @@
 <div align="center">
   <img src="https://img.shields.io/github/license/WaggBR/Wagg13Patch_Morphe?style=flat-square&label=license" alt="GPLv3 license" />
   <img src="https://img.shields.io/github/issues/WaggBR/Wagg13Patch_Morphe?style=flat-square&label=open%20issues" alt="Open issues" />
-  <img src="https://img.shields.io/badge/apps-60-0EA5E9?style=flat-square" alt="60 supported apps" />
-  <img src="https://img.shields.io/badge/patches-209-14B8A6?style=flat-square" alt="209 patches" />
+  <img src="https://img.shields.io/badge/apps-64-0EA5E9?style=flat-square" alt="64 supported apps" />
+  <img src="https://img.shields.io/badge/patches-219-14B8A6?style=flat-square" alt="219 patches" />
   <img src="https://img.shields.io/badge/primary%20architecture-arm64--v8a-64748B?style=flat-square" alt="arm64-v8a" />
 </div>
 
@@ -88,8 +88,8 @@ A quick overview of what each app's patches change. Select an app to jump to its
     <td width="50%" valign="middle">
       <a href="#app-car-scanner"><img src="assets/readme/app-icons/car-scanner.svg" width="56" height="56" align="left" alt="Car Scanner icon" /></a>
       <strong><a href="#app-car-scanner">Car Scanner</a></strong><br />
-      <sub>2 patches · v2.1.50 / v2.2.52</sub><br />
-      <sub>Pro unlock for the 2.2.52 arm64 build, plus ad removal on v2.1.50/v2.2.52.</sub>
+      <sub>2 patches · v2.2.52 / v2.2.64</sub><br />
+      <sub>Pro unlock for the 2.2.52 and 2.2.64 arm64 builds; Pro also hides ads.</sub>
     </td>
     <td width="50%" valign="middle">
       <a href="#app-pinterest"><img src="assets/readme/app-icons/pinterest.svg" width="56" height="56" align="left" alt="Pinterest icon" /></a>
@@ -387,8 +387,8 @@ A quick overview of what each app's patches change. Select an app to jump to its
     <td width="50%" valign="middle">
       <a href="#app-drivvo"><img src="assets/readme/app-icons/drivvo.svg" width="56" height="56" align="left" alt="Drivvo icon" /></a>
       <strong><a href="#app-drivvo">Drivvo</a></strong><br />
-      <sub>1 patch · v14.3</sub><br />
-      <sub>Premium unlock with ads removed.</sub>
+      <sub>2 patches · v14.3</sub><br />
+      <sub>Premium unlock, ads removed and your account stays on the device if banned.</sub>
     </td>
   </tr>
   <tr>
@@ -415,8 +415,8 @@ A quick overview of what each app's patches change. Select an app to jump to its
     <td width="50%" valign="middle">
       <a href="#app-google-translate"><img src="assets/readme/app-icons/google-translate.svg" width="56" height="56" align="left" alt="Google Translate icon" /></a>
       <strong><a href="#app-google-translate">Google Translate</a></strong><br />
-      <sub>1 patch · v10.47.83</sub><br />
-      <sub>Frosted-glass main screen. Note: online translation won't work on re-signed builds.</sub>
+      <sub>2 patches · v10.47.83</sub><br />
+      <sub>Frosted-glass main screen, plus microG-RE support. Note: online translation won't work on re-signed builds.</sub>
     </td>
   </tr>
   <tr>
@@ -437,7 +437,7 @@ A quick overview of what each app's patches change. Select an app to jump to its
     <td width="50%" valign="middle">
       <a href="#app-lightroom"><img src="assets/readme/app-icons/lightroom.svg" width="56" height="56" align="left" alt="Lightroom icon" /></a>
       <strong><a href="#app-lightroom">Lightroom</a></strong><br />
-      <sub>2 patches · v12.0.11</sub><br />
+      <sub>4 patches · v12.0.11 / v12.1.02 (Samsung Store)</sub><br />
       <sub>Premium unlock and promo/upsell hiding.</sub>
     </td>
   </tr>
@@ -467,6 +467,34 @@ A quick overview of what each app's patches change. Select an app to jump to its
       <strong><a href="#app-xiaomi-camera">Xiaomi Camera</a></strong><br />
       <sub>3 patches · v6.7.000500.0</sub><br />
       <sub>Runs on any phone, analytics off and hidden features unlocked.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="#app-hello-kitty-world"><img src="assets/readme/app-icons/hello-kitty-world.svg" width="56" height="56" align="left" alt="Hello Kitty World icon" /></a>
+      <strong><a href="#app-hello-kitty-world">Hello Kitty World</a></strong><br />
+      <sub>2 patches · v8.7</sub><br />
+      <sub>Free shopping (currency never runs out) and ad removal.</sub>
+    </td>
+    <td width="50%" valign="middle">
+      <a href="#app-solid-explorer"><img src="assets/readme/app-icons/solid-explorer.svg" width="56" height="56" align="left" alt="Solid Explorer icon" /></a>
+      <strong><a href="#app-solid-explorer">Solid Explorer</a></strong><br />
+      <sub>1 patch · v3.7.2b</sub><br />
+      <sub>Enables the features locked behind the Pro subscription.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="#app-payback-3"><img src="assets/readme/app-icons/payback-3.svg" width="56" height="56" align="left" alt="Payback 3 icon" /></a>
+      <strong><a href="#app-payback-3">Payback 3</a></strong><br />
+      <sub>1 patch · v3.0.4</sub><br />
+      <sub>Unlocks purchases and removes ads.</sub>
+    </td>
+    <td width="50%" valign="middle">
+      <a href="#app-cpu-x"><img src="assets/readme/app-icons/cpu-x.svg" width="56" height="56" align="left" alt="CPU X icon" /></a>
+      <strong><a href="#app-cpu-x">CPU X</a></strong><br />
+      <sub>2 patches · v4.1.8</sub><br />
+      <sub>Premium unlock and a pure-black AMOLED theme option.</sub>
     </td>
   </tr>
 </table>
@@ -509,7 +537,7 @@ Open this link on your Android device with Morphe Manager installed:
 The list below contains the complete patch-level index, including exact supported versions and short descriptions. Expand an app to inspect its patches.
 
 <!-- PATCHES_START -->
-> **[v1.8.0](https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.8.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;209 patches total
+> **[v1.8.0](https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.8.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;219 patches total
 <a id="app-f-droid"></a>
 <details>
 <summary>📦 F-Droid&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
@@ -533,7 +561,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 5.9.18 |
-| :----: |
+| :---: |
 
 - **AMOLED theme**
   Makes dark mode pure black. Light mode stays the same.
@@ -552,7 +580,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 6.5.13 |
-| :----: |
+| :---: |
 
 - **AMOLED theme**
   Turns the Dark Theme into pure black for OLED screens (backgrounds, toolbar, tabs, status bar and settings) and enables it by default. You can still switch it off in Settings.
@@ -571,7 +599,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.0.10 |
-| :----: |
+| :---: |
 
 - **AMOLED theme Extended**
   Makes the Black theme truly black on every screen (settings, about, editor, dialogs, menus, toolbar and status bar) and the default on a fresh install. A theme you already picked is kept.
@@ -592,7 +620,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.261119.19 | 1.261120.19 | 1.261209.19 | 1.261211.19 |
-| :---------: | :---------: | :---------: | :---------: |
+| :---: | :---: | :---: | :---: |
 
 - **Account switcher**
   Enables the app's built-in account switcher, so you can keep several accounts (up to 3) and switch between them without signing out.
@@ -600,6 +628,24 @@ The list below contains the complete patch-level index, including exact supporte
   Stops the app sending reports about crashes and errors to an outside service.
 - **GmsCore support (microG)**
   Routes Google Play Services calls to GmsCore/microG so Google account sign-in works after the app is re-signed. Requires GmsCore (app.revanced.android.gms) installed.
+
+</details>
+
+<a id="app-google-translate"></a>
+<details>
+<summary>📦 Google Translate&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 10.47.83.1035954505.3-release |
+| :---: |
+
+- **Add microG-RE support**
+  Builds microG Translate, a separate app next to Google Translate that signs in through microG-RE. Not for root installs. Requires MicroG-RE or ReVanced GmsCore installed.
+  - ⚙️ Options: Package name
+- **Glass effect**
+  Gives the main screen a frosted-glass look: see-through cards and bars over the wallpaper, plus a soft light edge on the bottom bar. Settings and dialogs stay solid. With window blur (Android 12+) the wallpaper is also blurred; without it the surfaces stay translucent over the sharp wallpaper. WARNING: online translation will not work in patched builds. Morphe re-signs the APK and Google's servers reject re-signed apps (HTTP 400, 'check your connection' error, spatula app-credential check against the Google signing certificate). This affects every re-signed build, patched or not; use the original APK for online translation.
 
 </details>
 
@@ -611,7 +657,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 13.4.6.2 |
-| :------: |
+| :---: |
 
 - **Anti-delete messages**
   Keeps messages that other people delete, while your own deletes still work.
@@ -656,7 +702,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 452.1.0.53.64 | 439.0.0.37.89 |
-| :-----------: | :-----------: |
+| :---: | :---: |
 
 - **Archive current story**
   Adds "Archive current story" to the long-press menu of your own story avatar.
@@ -671,6 +717,23 @@ The list below contains the complete patch-level index, including exact supporte
 
 </details>
 
+<a id="app-cpu-x"></a>
+<details>
+<summary>📦 CPU X&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 4.1.8 |
+| :---: |
+
+- **Black AMOLED theme**
+  Adds a "Black AMOLED" option to Settings > Theme: pure black backgrounds and near-black cards on every screen, while Light and Dark stay unchanged.
+- **Enable premium**
+  Enables the ad-free (premium) state without a purchase: removes ads and hides the purchase screen and buttons.
+
+</details>
+
 <a id="app-devcheck"></a>
 <details>
 <summary>📦 DevCheck&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
@@ -678,8 +741,8 @@ The list below contains the complete patch-level index, including exact supporte
 
 **🎯 Supported versions:**
 
-| 6.68 |
-| :--: |
+| 6.68 | 6.77 |
+| :---: | :---: |
 
 - **Black AMOLED theme**
   Makes the dark theme of every accent color truly black (windows, cards, toolbar, dialogs and Material 3 surfaces). The light theme is not changed.
@@ -699,7 +762,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.3.02 |
-| :----: |
+| :---: |
 
 - **Block app open reports**
   Stops the app from telling BuzzCast every time you open it.
@@ -753,7 +816,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 7.63.0.76330810 |
-| :-------------: |
+| :---: |
 
 - **Block tracking**
   Stops the app from sending your usage data and from tracking you for ads.
@@ -772,7 +835,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 14.39.0 | 14.40.0 | 14.41.0 | 14.44.0 | 14.45.0 | 14.46.0 | 14.47.0 |
-| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 - **Block usage tracking**
   Stops the app from sending your activity to Firebase and AppsFlyer.
@@ -826,7 +889,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.19.0 |
-| :----: |
+| :---: |
 
 - **Custom sun value**
   Sets the starting sun and the amount each sun pickup adds.
@@ -852,8 +915,8 @@ The list below contains the complete patch-level index, including exact supporte
 
 **🎯 Supported versions:**
 
-| 3.5.2.0029 |
-| :--------: |
+| 3.6.1.0001 |
+| :---: |
 
 - **Custom video bitrate**
   Records video at exactly the quality/file-size you choose, instead of the Low/Medium/High presets. Small preview copies are unchanged.
@@ -875,7 +938,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 5.494.0 |
-| :-----: |
+| :---: |
 
 - **Disable ad network SDKs**
   Stops several advertising companies from starting when the app opens. May break rewarded videos.
@@ -906,7 +969,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 6.7.000500.0 |
-| :----------: |
+| :---: |
 
 - **Disable analytics**
   Stops the app from sending usage data to Xiaomi.
@@ -925,7 +988,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 4.2.18 |
-| :----: |
+| :---: |
 
 - **Disable telemetry**
   Turns off Firebase Analytics, Google Analytics, advertising ID collection and Crashlytics through the manifest.
@@ -944,7 +1007,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 605116 |
-| :----: |
+| :---: |
 
 - **Disable telemetry**
   Turns off analytics (Firebase, Crashlytics, Facebook) and removes unused ad permissions.
@@ -977,10 +1040,9 @@ The list below contains the complete patch-level index, including exact supporte
 
 **🎯 Supported versions:**
 
-| 435.0.0.37.76 |                           451.0.0.53.80                           |
-| :-----------: | :---------------------------------------------------------------: |
-|               |           arm64-v8a InstaPrime V8.1 Clone only (SHA-256           |
-|               | 1226331FC74FFDCCC21A5C62F2E65A16F9B3B14A2C4CAEA514E32FF94AD4D97D) |
+| 435.0.0.37.76 | 451.0.0.53.80 |
+| :---: | :---: |
+|  | arm64-v8a InstaPrime V8.1 Clone only (SHA-256 1226331FC74FFDCCC21A5C62F2E65A16F9B3B14A2C4CAEA514E32FF94AD4D97D) |
 
 - **Disable update check**
   Turns off InstaPrime's update check so no update dialog or forced update is ever shown.
@@ -988,8 +1050,7 @@ The list below contains the complete patch-level index, including exact supporte
   Enables an unlimited local Premium subscription in the mod's features and removes the forced update.
 - **InstaPrime v8 full mod (beta 2)**
   Full InstaPrime V8.1 mod (base 451.0.0.53.80, arm64): local Premium, ads/analytics/update off
-- **Acknowledgment**
-    credits to Ovila for the telemetry patches
+
 </details>
 
 <a id="app-amnis"></a>
@@ -1000,7 +1061,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.0.18 |
-| :----: |
+| :---: |
 
 - **Enable Premium**
   Unlocks Premium and blocks every ad — banners, full-screen and rewarded. Warning: some torrents may still fail to load or close the app.
@@ -1030,7 +1091,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.3.6 Lancelot |
-| :------------: |
+| :---: |
 
 - **Enable Premium**
   Unlocks premium features and skips the purchase screen.
@@ -1038,6 +1099,21 @@ The list below contains the complete patch-level index, including exact supporte
   Lets you back up photos to Google Drive even on phones without Google's services.
 - **Remove ads**
   Removes all ads from the app.
+
+</details>
+
+<a id="app-solid-explorer"></a>
+<details>
+<summary>📦 Solid Explorer&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 3.7.2b |
+| :---: |
+
+- **Enable Pro**
+  Enables the features locked behind the Solid Explorer Pro subscription.
 
 </details>
 
@@ -1049,7 +1125,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 31.2.6 |
-| :----: |
+| :---: |
 
 - **Enable dark mode**
   Turns on Picsart's built-in dark theme, with pure-black backgrounds (best on OLED/AMOLED screens). Experimental: it rewrites a lot of the interface, so some screens can look wrong or misbehave.
@@ -1073,7 +1149,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 4.11.1 |
-| :----: |
+| :---: |
 
 - **Enable premium**
   Unlocks premium features such as date conditions, multiple rules, and backups.
@@ -1097,18 +1173,20 @@ The list below contains the complete patch-level index, including exact supporte
 
 </details>
 
-<a id="app-google-translate"></a>
+<a id="app-hello-kitty-world"></a>
 <details>
-<summary>📦 Google Translate&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<summary>📦 Hello Kitty World&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 10.47.83.1035954505.3-release |
-| :---------------------------: |
+| 8.7 |
+| :---: |
 
-- **Glass effect**
-  Gives the main screen a frosted-glass look: see-through cards and bars over the wallpaper, plus a soft light edge on the bottom bar. Settings and dialogs stay solid. With window blur (Android 12+) the wallpaper is also blurred; without it the surfaces stay translucent over the sharp wallpaper. WARNING: online translation will not work in patched builds. Morphe re-signs the APK and Google's servers reject re-signed apps (HTTP 400, 'check your connection' error, spatula app-credential check against the Google signing certificate). This affects every re-signed build, patched or not; use the original APK for online translation.
+- **Free shopping**
+  In-game currency never runs out and IAP packs show as owned, so the shop is free.
+- **Remove ads**
+  Skips interstitials, rewarded videos and banners; the game follows its own no-ad flow.
 
 </details>
 
@@ -1150,18 +1228,22 @@ The list below contains the complete patch-level index, including exact supporte
 
 <a id="app-lightroom"></a>
 <details>
-<summary>📦 Lightroom&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<summary>📦 Lightroom&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 12.0.11 |
-| :-----: |
+| 12.0.11 | 12.1.02 |
+| :---: | :---: |
 
 - **Hide Premium promotions**
-  Hides upsell banners and 'go premium' buttons so the app shows only your tools.
+  12.0.11 ONLY (APKMirror/Play build). patches for those. Hides upsell banners and 'go premium' buttons so the app shows only your tools.
+- **Hide Premium promotions (Samsung Store 12.1.02)**
+  Samsung Galaxy Store build ONLY (12.1.02). Hides upsell banners and 'go premium' buttons so the app shows only your tools.
 - **Unlock premium**
-  Unlocks premium features so paid tools and filters are available for free. NOTE: "Recommended Presets" tab shows "Service unavailable" because Adobe's server detects the modified app and returns empty list. Morphe patches cannot strip libpairipcore.so like regular mod APKs.
+  12.0.11 ONLY (APKMirror/Play build). Unlocks premium features so paid tools and filters are available for free. NOTE: "Recommended Presets" tab shows "Service unavailable" & "Generative edits (Remove tool)" crash on save because Adobe's server detects the modified app.
+- **Unlock premium (Samsung Store 12.1.02)**
+  Samsung Galaxy Store build ONLY (12.1.02, Adobe-signed, no PairIP). Unlocks premium features so paid tools and filters are available for free.
 
 </details>
 
@@ -1173,7 +1255,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 2.7.1 | 2.8.0 | 2.10.2 | 2.11.0 |
-| :---: | :---: | :----: | :----: |
+| :---: | :---: | :---: | :---: |
 
 - **Hide alerts while scrolling**
   Tucks the home alerts away while you scroll the app list and shows them again at the top.
@@ -1192,7 +1274,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.3.2.3 |
-| :-----: |
+| :---: |
 
 - **Install alongside original (com.miui.notes.morphe)**
   Installs it as a separate cloned app (package com.miui.notes.morphe) so it can sit alongside the original Xiaomi Notes.
@@ -1214,12 +1296,29 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 457.0.0.56.73 |
-| :-----------: |
+| :---: |
 
 - **Instants Mod (457)**
   Gallery photo/video upload for Instagram Instants 457, with the camera's filters.
 - **Mod Settings**
   Adds a Mod Settings screen to the Instants settings with toggles for the mod features and privacy options.
+
+</details>
+
+<a id="app-drivvo"></a>
+<details>
+<summary>📦 Drivvo&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 14.3 |
+| :---: |
+
+- **Keep account BAN on device **
+  Prevents the server from disconnecting you if your account is banned, by keeping your local account on the device in offline mode.
+- **Unlock premium**
+  Unlocks premium features and removes ads.
 
 </details>
 
@@ -1248,7 +1347,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | V1-250221 |
-| :-------: |
+| :---: |
 
 - **Permission prompt on start**
   Shows the "All files access" permission dialog when the app starts and opens the app's own settings page.
@@ -1267,7 +1366,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 2.1.50 |
-| :----: |
+| :---: |
 
 - **Photo Search Remove Ads**
   Removes all ads (banners, full-screen and app-open ads) and stops the app from requesting them.
@@ -1283,8 +1382,9 @@ The list below contains the complete patch-level index, including exact supporte
 
 **🎯 Supported versions:**
 
-| 16  |
-| :-: |
+| 16 |
+| :---: |
+| Android 16 (API 36) only. Android 15 and 17 have official Pixel Launcher builds. |
 
 - **ROM compatibility layer**
   Lets Pixel Launcher run on non-Pixel Android 16 ROMs, -tested in HyperOS
@@ -1298,15 +1398,15 @@ The list below contains the complete patch-level index, including exact supporte
 
 **🎯 Supported versions:**
 
-| 3.40.1 |
-| :----: |
+| 3.43.1 |
+| :---: |
 
 - **Remove Ads**
-  Removes all ads from the app. Works only on version 3.40.1.
+  Removes all ads from the app. Works only on version 3.43.1.
 - **Remove Sticker Watermark**
-  Removes the watermark added to saved stickers. Works only on version 3.40.1.
+  Removes the watermark added to saved stickers. Works only on version 3.43.1.
 - **Unlock Plus**
-  Unlocks all Sticker.ly Plus features. Works only on version 3.40.1.
+  Unlocks all Sticker.ly Plus features. Works only on version 3.43.1.
 
 </details>
 
@@ -1318,7 +1418,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 2.381.110 |
-| :-------: |
+| :---: |
 
 - **Remove BG Remove Ads**
   Removes all ads (banners, full-screen, app-open, native and rewarded) and stops the app from requesting them.
@@ -1335,7 +1435,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 2.1.50 | 2.2.52 |
-| :----: | :----: |
+| :---: | :---: |
 
 - **Remove ads**
   Disables ads (banner, interstitial, open, rewarded) and the consent pop-up.
@@ -1352,7 +1452,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.60 |
-| :--: |
+| :---: |
 
 - **Remove ads**
   Stops the ad service from loading the full-screen ads. Requires "Unlock premium".
@@ -1374,7 +1474,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 36.0.0 |
-| :----: |
+| :---: |
 
 - **Remove ads**
   Removes the banner ads and the full-screen ads shown when saving or sharing.
@@ -1389,7 +1489,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 2.12.1 |
-| :----: |
+| :---: |
 
 - **Remove ads**
   Removes the banner ads shown in the app.
@@ -1406,7 +1506,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.8.21 |
-| :----: |
+| :---: |
 
 - **Remove ads**
   Removes all ad types and stops the ad service from starting. Requires "Unlock premium".
@@ -1457,7 +1557,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.73 |
-| :--: |
+| :---: |
 
 - **Remove ads and unlock features**
   Removes all ads and unlocks the features that normally ask you to watch an ad first.
@@ -1472,7 +1572,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.11.1 |
-| :----: |
+| :---: |
 
 - **Remove ads and video blocking**
   Removes banners and rewarded video ads when scheduling or favoriting. Also adds a link to the developer's Telegram channel at the top.
@@ -1531,7 +1631,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.30.80 |
-| :-----: |
+| :---: |
 
 - **StickerMaker Remove Ads**
   Stops the app from requesting and showing any ad (interstitial, app open, native and banner).
@@ -1548,7 +1648,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 17.44.0 | 17.46.1 |
-| :-----: | :-----: |
+| :---: | :---: |
 
 - **Tinder AMOLED Theme**
   Turns the dark theme backgrounds (main surface, cards, sheets, menus and profile screens) pure black.
@@ -1622,7 +1722,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 3.11.0 | 3.10.1 |
-| :----: | :----: |
+| :---: | :---: |
 
 - **Unlock Premium**
   Unlocks all premium features in Image & Video Date Fixer.
@@ -1637,25 +1737,25 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 1.4 | 1.4.1 | 1.4.4 | 1.4.8 |
-| :-: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: |
 
 - **Unlock Premium**
   Unlocks premium camera features and removes license verification.
 
 </details>
 
-<a id="app-drivvo"></a>
+<a id="app-payback-3"></a>
 <details>
-<summary>📦 Drivvo&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<summary>📦 Payback 3&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 14.3 |
-| :--: |
+| 3.0.4 |
+| :---: |
 
-- **Unlock premium**
-  Unlocks premium features and removes ads.
+- **Unlock Purchased**
+  Marks the unlimited-coins and remove-ads purchases as owned.
 
 </details>
 
@@ -1666,7 +1766,7 @@ The list below contains the complete patch-level index, including exact supporte
 
 **🎯 Supported versions:**
 
-| 2.7.9 |
+| 2.8.0 |
 | :---: |
 
 - **Video Downloader Disable downloader from download menu**
@@ -1692,7 +1792,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 6.47.1 |
-| :----: |
+| :---: |
 
 - **Yoosee Remove Ads**
   Removes the opening ad, banners and rewarded videos, and stops the ad service from starting.
@@ -1709,7 +1809,7 @@ The list below contains the complete patch-level index, including exact supporte
 **🎯 Supported versions:**
 
 | 7.9.5_G |
-| :-----: |
+| :---: |
 
 - **iCSee Remove Ads**
   Removes the ads shown when the app opens and between screens.
@@ -1766,12 +1866,12 @@ The list below contains the complete patch-level index, including exact supporte
 - **Limitations:** No Tinder premium subscription can be unlocked by these patches - everything validated by Tinder's servers (including the people who liked your profile) stays locked. The signature spoof needed for push notifications is applied automatically with any patch selection. See **Important Warnings** at the top of this page.
 - **Ban risk:** ⚠️ Account restrictions or bans are possible. The author is not responsible for them.
 
-#### 🚗 Car Scanner — Pro Unlock & Ads
+#### 🚗 Car Scanner — Pro Unlock
 - **Package:** `com.ovz.carscanner`
 - **Functionality:**
   - **Unlock Pro (2.2.52):** Pro unlock for the 2.2.52 arm64 build, rewriting its managed store and native guard so the app keeps working after patching.
-  - **Remove ads:** disables the banner, full-screen, app-open and rewarded ads and the consent pop-up.
-- **Compatibility:** v2.1.50 and v2.2.52
+  - **Unlock Pro (2.2.64):** Pro unlock for the 2.2.64 arm64 build, same managed-store transformation. With Pro active the app hides its ads.
+- **Compatibility:** v2.2.52 and v2.2.64
 - **Status:** ✅ Active & Maintained
 - **Limitations:** The Pro state is simulated locally. Features or services validated by Car Scanner's servers remain unavailable.
 
@@ -1847,6 +1947,7 @@ The list below contains the complete patch-level index, including exact supporte
   - **Disable update check:** turns off the update check so no update dialog or forced update appears.
   - **Enable Premium:** makes the app treat the current account as infinite VIP (local state).
   - **InstaPrime v8 full mod (beta 2):** applies the prebuilt InstaPrime V8 core and customizes the in-app texts.
+  - **Acknowledgment:** credits to Ovila for the telemetry patches.
 - **Compatibility:** v435.0.0.37.76 (Mod 7.2 CLONE) and v451.0.0.53.80 (V8)
 - **Status:** ✅ Active & Maintained
 - **Limitations:** Premium is a local flag. "VIEW BLOCKED PROFILE" is provided by the server; it will not work.
@@ -1962,7 +2063,7 @@ The list below contains the complete patch-level index, including exact supporte
 - **Functionality:**
   - **Account switcher:** enables the app's built-in account switcher (up to 3 accounts) without signing out.
   - **Block Sentry telemetry:** clears the Sentry DSN at startup, which disables crash, error and performance reporting.
-  - **GmsCore support (microG):** lets you sign in with a Google account without Google's own apps, using the free replacement app GmsCore. You must install GmsCore first. -UNSTABLE
+  - **GmsCore support (microG):** lets you sign in with a Google account without Google's own apps, using the free replacement app GmsCore. You must install GmsCore first.
 - **Compatibility:** v1.261119.19, v1.261120.19, v1.261209.19 and v1.261211.19
 - **Status:** 🧪 New
 - **Ban risk:** ⚠️ Account restrictions or bans are possible. The author is not responsible for them.
@@ -2106,9 +2207,11 @@ The list below contains the complete patch-level index, including exact supporte
 - **Functionality:**
   - **Unlock Premium:** unlocks premium features so paid tools and filters are available for free.
   - **Hide Premium promotions:** hides upsell banners and "go premium" buttons so the app shows only your tools.
-- **Compatibility:** v12.0.11 only
+  - **Unlock premium (Samsung Store 12.1.02):** same premium unlock for the Samsung Galaxy Store build.
+  - **Hide Premium promotions (Samsung Store 12.1.02):** hides upsell banners and "go premium" buttons on the Samsung build.
+- **Compatibility:** v12.0.11 and v12.1.02 (Samsung Galaxy Store)
 - **Status:** ✅ Active & Maintained
-- **Limitations:** The premium state is simulated locally. Anything validated by Adobe's servers remains unavailable.
+- **Limitations:** The premium state is simulated locally. Anything validated by Adobe's servers remains unavailable. On the 12.0.11 build, the Recommended Presets tab shows "Service unavailable" and generative edits (Remove tool) crash on save because Adobe's server detects the modified app.
 
 #### 🌐 Universal — MicroG Integration
 - **Functionality:** Allows an app to work without root by using MicroG instead of Google Play Services.
@@ -2287,7 +2390,7 @@ For questions about Morphe itself, visit [Morphe's official documentation](https
 
 ## Project statistics
 
-- **Total Patches:** 60 applications (209 patches, including 2 universal patches)
+- **Total Patches:** 64 applications (219 patches, including 2 universal patches)
 - **Last Updated:** December 2026
 - **Status:** Actively maintained
 - **Architecture Support:** arm64-v8a (primary)
