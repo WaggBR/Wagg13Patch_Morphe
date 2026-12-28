@@ -2,7 +2,11 @@ package app.morphe.patches.yoosee
 
 import app.morphe.patcher.patch.resourcePatch
 import org.w3c.dom.Element
-import javax.imageio.ImageIO
+import java.io.ByteArrayOutputStream
+import java.io.File
+import java.util.zip.CRC32
+import java.util.zip.Deflater
+import java.util.zip.Inflater
 
 /**
  * Yoosee ships a Light theme even in values-night (Theme.Yoosee's parent stays
@@ -112,27 +116,16 @@ val yooseeAmoledThemePatch = resourcePatch(
         val resDir = get("res")
 
         // Local black PNG icons on the Conta screen (help/feedback "?" and
-        // about "!" rows): pixels that are near-black become light gray,
-        // alpha preserved. Remote order icons are handled by the tint patch.
+        // about "!" rows): near-black pixels become light gray, alpha kept.
+        // Pure-Kotlin PNG codec: the Manager runs patches on Android, where
+        // desktop-only APIs (javax.imageio/AWT) do not exist. Remote order
+        // icons are handled by the tint patch.
         resDir.listFiles { file -> file.isDirectory && file.name.startsWith("drawable") }
             ?.forEach { dir ->
                 dir.listFiles { file ->
                     file.isFile && file.extension == "png" && file.name in setOf("help.png", "ic_about.png")
                 }?.forEach { file ->
-                    val image = ImageIO.read(file) ?: return@forEach
-                    for (y in 0 until image.height) {
-                        for (x in 0 until image.width) {
-                            val argb = image.getRGB(x, y)
-                            val alpha = argb ushr 24
-                            val r = (argb shr 16) and 0xFF
-                            val g = (argb shr 8) and 0xFF
-                            val b = argb and 0xFF
-                            if (alpha > 0 && maxOf(r, g, b) < 0x80) {
-                                image.setRGB(x, y, (alpha shl 24) or 0xE8E8E8)
-                            }
-                        }
-                    }
-                    ImageIO.write(image, "png", file)
+                    runCatching { recolorDarkPngPixels(file) }
                 }
             }
 
@@ -345,4 +338,228 @@ val yooseeAmoledThemePatch = resourcePatch(
                 }
             }
     }
+}
+
+// ----------------------------------------------------------------------------
+// Minimal PNG codec (8-bit, non-interlaced). No desktop-only APIs: this runs
+// inside the Manager on Android too. Unsupported files are left untouched.
+// ----------------------------------------------------------------------------
+
+private fun recolorDarkPngPixels(file: File) {
+    val (width, height, rgba) = decodePngToRgba(file.readBytes()) ?: return
+    for (i in 0 until width * height) {
+        val o = i * 4
+        val alpha = rgba[o + 3].toInt() and 0xFF
+        val r = rgba[o].toInt() and 0xFF
+        val g = rgba[o + 1].toInt() and 0xFF
+        val b = rgba[o + 2].toInt() and 0xFF
+        if (alpha > 0 && maxOf(r, g, b) < 0x80) {
+            rgba[o] = 0xE8.toByte()
+            rgba[o + 1] = 0xE8.toByte()
+            rgba[o + 2] = 0xE8.toByte()
+        }
+    }
+    file.writeBytes(encodePngRgba(width, height, rgba))
+}
+
+private fun decodePngToRgba(bytes: ByteArray): Triple<Int, Int, ByteArray>? {
+    val signature = byteArrayOf(0x89.toByte(), 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A)
+    if (bytes.size < 8 || !signature.indices.all { bytes[it] == signature[it] }) return null
+
+    var width = 0
+    var height = 0
+    var bitDepth = 0
+    var colorType = -1
+    var interlace = 0
+    var palette: ByteArray? = null
+    var transparency: ByteArray? = null
+    val compressed = ByteArrayOutputStream()
+
+    var pos = 8
+    while (pos + 12 <= bytes.size) {
+        val length = readBe32(bytes, pos)
+        val type = String(bytes, pos + 4, 4, Charsets.US_ASCII)
+        val dataStart = pos + 8
+        if (length < 0 || dataStart + length > bytes.size) return null
+        when (type) {
+            "IHDR" -> {
+                width = readBe32(bytes, dataStart)
+                height = readBe32(bytes, dataStart + 4)
+                bitDepth = bytes[dataStart + 8].toInt() and 0xFF
+                colorType = bytes[dataStart + 9].toInt() and 0xFF
+                interlace = bytes[dataStart + 12].toInt() and 0xFF
+            }
+            "PLTE" -> palette = bytes.copyOfRange(dataStart, dataStart + length)
+            "tRNS" -> transparency = bytes.copyOfRange(dataStart, dataStart + length)
+            "IDAT" -> compressed.write(bytes, dataStart, length)
+            "IEND" -> break
+        }
+        pos = dataStart + length + 4
+    }
+
+    if (width <= 0 || height <= 0 || bitDepth != 8 || interlace != 0) return null
+    val channels = when (colorType) {
+        0, 3 -> 1
+        2 -> 3
+        4 -> 2
+        6 -> 4
+        else -> return null
+    }
+    if (colorType == 3 && palette == null) return null
+
+    val raw = inflateAll(compressed.toByteArray()) ?: return null
+    val stride = width * channels
+    val expected = height * (stride + 1)
+    if (raw.size < expected) return null
+
+    val rows = Array(height) { ByteArray(stride) }
+    for (y in 0 until height) {
+        val offset = y * (stride + 1)
+        val filter = raw[offset].toInt() and 0xFF
+        val line = raw.copyOfRange(offset + 1, offset + 1 + stride)
+        val prev = if (y > 0) rows[y - 1] else null
+        when (filter) {
+            0 -> Unit
+            1 -> for (x in channels until stride) {
+                line[x] = (line[x].toInt() + line[x - channels].toInt()).toByte()
+            }
+            2 -> if (prev != null) for (x in 0 until stride) {
+                line[x] = (line[x].toInt() + prev[x].toInt()).toByte()
+            }
+            3 -> for (x in 0 until stride) {
+                val left = if (x >= channels) line[x - channels].toInt() and 0xFF else 0
+                val up = prev?.get(x)?.toInt()?.and(0xFF) ?: 0
+                line[x] = (line[x].toInt() + (left + up) / 2).toByte()
+            }
+            4 -> for (x in 0 until stride) {
+                val a = if (x >= channels) line[x - channels].toInt() and 0xFF else 0
+                val b = prev?.get(x)?.toInt()?.and(0xFF) ?: 0
+                val c = if (prev != null && x >= channels) prev[x - channels].toInt() and 0xFF else 0
+                line[x] = (line[x].toInt() + paethPredictor(a, b, c)).toByte()
+            }
+            else -> return null
+        }
+        rows[y] = line
+    }
+
+    val rgba = ByteArray(width * height * 4)
+    for (y in 0 until height) {
+        val row = rows[y]
+        for (x in 0 until width) {
+            val si = x * channels
+            val di = (y * width + x) * 4
+            when (colorType) {
+                0 -> {
+                    val v = row[si]
+                    rgba[di] = v; rgba[di + 1] = v; rgba[di + 2] = v; rgba[di + 3] = 0xFF.toByte()
+                }
+                2 -> {
+                    rgba[di] = row[si]; rgba[di + 1] = row[si + 1]; rgba[di + 2] = row[si + 2]; rgba[di + 3] = 0xFF.toByte()
+                }
+                3 -> {
+                    val index = row[si].toInt() and 0xFF
+                    val pal = palette!!
+                    if (index * 3 + 2 >= pal.size) return null
+                    rgba[di] = pal[index * 3]
+                    rgba[di + 1] = pal[index * 3 + 1]
+                    rgba[di + 2] = pal[index * 3 + 2]
+                    rgba[di + 3] = if (transparency != null && index < transparency.size) {
+                        transparency[index]
+                    } else {
+                        0xFF.toByte()
+                    }
+                }
+                4 -> {
+                    val v = row[si]
+                    rgba[di] = v; rgba[di + 1] = v; rgba[di + 2] = v; rgba[di + 3] = row[si + 1]
+                }
+                6 -> {
+                    rgba[di] = row[si]; rgba[di + 1] = row[si + 1]; rgba[di + 2] = row[si + 2]; rgba[di + 3] = row[si + 3]
+                }
+            }
+        }
+    }
+    return Triple(width, height, rgba)
+}
+
+private fun encodePngRgba(width: Int, height: Int, rgba: ByteArray): ByteArray {
+    val raw = ByteArrayOutputStream()
+    for (y in 0 until height) {
+        raw.write(0)
+        raw.write(rgba, y * width * 4, width * 4)
+    }
+    val deflater = Deflater()
+    deflater.setInput(raw.toByteArray())
+    deflater.finish()
+    val compressed = ByteArrayOutputStream()
+    val buffer = ByteArray(8192)
+    while (!deflater.finished()) {
+        val n = deflater.deflate(buffer)
+        if (n > 0) compressed.write(buffer, 0, n)
+    }
+    deflater.end()
+
+    val out = ByteArrayOutputStream()
+    out.write(byteArrayOf(0x89.toByte(), 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A))
+    val ihdr = ByteArrayOutputStream()
+    writeBe32(ihdr, width)
+    writeBe32(ihdr, height)
+    ihdr.write(8) // bit depth
+    ihdr.write(6) // RGBA
+    ihdr.write(0); ihdr.write(0); ihdr.write(0)
+    writePngChunk(out, "IHDR", ihdr.toByteArray())
+    writePngChunk(out, "IDAT", compressed.toByteArray())
+    writePngChunk(out, "IEND", ByteArray(0))
+    return out.toByteArray()
+}
+
+private fun writePngChunk(out: ByteArrayOutputStream, type: String, data: ByteArray) {
+    writeBe32(out, data.size)
+    val typeBytes = type.toByteArray(Charsets.US_ASCII)
+    out.write(typeBytes)
+    out.write(data)
+    val crc = CRC32()
+    crc.update(typeBytes)
+    crc.update(data)
+    writeBe32(out, crc.value.toInt())
+}
+
+private fun inflateAll(data: ByteArray): ByteArray? {
+    val inflater = Inflater()
+    inflater.setInput(data)
+    val out = ByteArrayOutputStream()
+    val buffer = ByteArray(8192)
+    return try {
+        while (!inflater.finished()) {
+            val n = inflater.inflate(buffer)
+            if (n == 0 && !inflater.finished()) return null
+            out.write(buffer, 0, n)
+        }
+        out.toByteArray()
+    } catch (_: Exception) {
+        null
+    } finally {
+        inflater.end()
+    }
+}
+
+private fun paethPredictor(a: Int, b: Int, c: Int): Int {
+    val p = a + b - c
+    val pa = kotlin.math.abs(p - a)
+    val pb = kotlin.math.abs(p - b)
+    val pc = kotlin.math.abs(p - c)
+    return if (pa <= pb && pa <= pc) a else if (pb <= pc) b else c
+}
+
+private fun readBe32(bytes: ByteArray, offset: Int): Int =
+    ((bytes[offset].toInt() and 0xFF) shl 24) or
+        ((bytes[offset + 1].toInt() and 0xFF) shl 16) or
+        ((bytes[offset + 2].toInt() and 0xFF) shl 8) or
+        (bytes[offset + 3].toInt() and 0xFF)
+
+private fun writeBe32(out: ByteArrayOutputStream, value: Int) {
+    out.write((value ushr 24) and 0xFF)
+    out.write((value ushr 16) and 0xFF)
+    out.write((value ushr 8) and 0xFF)
+    out.write(value and 0xFF)
 }
