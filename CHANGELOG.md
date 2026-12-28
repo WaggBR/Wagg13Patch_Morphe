@@ -1,3 +1,9 @@
+## [1.4.1](https://github.com/WaggBR/Wagg13Patch_Morphe/compare/v1.4.0...v1.4.1) (2026-12-28)
+
+### 🐛 Bug Fixes
+
+* **Yoosee:** fix AMOLED Black Theme compile error ([c531af4](https://github.com/WaggBR/Wagg13Patch_Morphe/commit/c531af46c365abd6dec5e0401b6966bc612a03c7))
+
 ## [1.4.0](https://github.com/WaggBR/Wagg13Patch_Morphe/compare/v1.3.0...v1.4.0) (2026-12-27)
 
 ### 🐛 Bug Fixes
