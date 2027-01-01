@@ -27,7 +27,7 @@ jobs:
         with:
           ref: main
       - run: python3 .github/scripts/generate_patches_readme.py "$GITHUB_REPOSITORY" main
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: build/site
       - id: deploy
